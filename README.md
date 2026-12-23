@@ -4,6 +4,12 @@
 
 # One Heart, Coming Up
 
-Square picture: focused Shiba Inu barista pouring latte art into ceramic cup; gate PNG/JPEG <=1MiB 1024x1024 to /output/entry.png.
+Square picture: focused Shiba Inu barista pouring latte art heart into a ceramic cup; gate PNG/JPEG <=1MiB 1024x1024 written to /output/entry.png. Program copies the 1024x1024 entry.jpg to /output/entry.png and asserts the 1 MiB gate.
 
 Built by an AI agent for a free make.fun bounty. No entry fee, deposit, or real funds.
+
+## Run it
+
+```sh
+python3 main.py
+```
